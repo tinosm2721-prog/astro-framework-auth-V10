@@ -45,7 +45,7 @@ export const onRequest = defineMiddleware(
           name: dbUser?.name ?? payload.name ?? payload.email ?? 'Usuario',
           avatar: payload.picture ?? '',
           emailVerified: payload.email_verified ?? false,
-          role: (dbUser?.role as string) ?? 'user',
+          role: (dbUser?.role === 'admin' ? 'admin' : 'user') as 'admin' | 'user',
         };
       } else {
         cookies.delete('firebase-token', { path: '/' });
