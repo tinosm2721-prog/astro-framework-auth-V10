@@ -17,7 +17,7 @@ const initials = user
       Home
     </a>
 
-    {isLoggedIn && (user?.role === 'admin' || user?.role === 'sub user') && (
+    {isLoggedIn && (user?.role === 'admin') && (
       <a href="/admin"
         class="border border-gray-300 px-4 py-1.5 rounded text-sm font-medium text-gray-700 hover:bg-gray-50 transition">
         Admin
